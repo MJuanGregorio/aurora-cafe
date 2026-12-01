@@ -1,11 +1,8 @@
 # Aurora Café & Padaria — Cardápio digital
 
-Prova prática de **Web 2**: cardápio digital (delivery) de uma cafeteria e padaria fictícia, com **sacola de pedido funcional**. O projeto usa como referência a tela-modelo "Brasa", com tema, identidade visual e conteúdo próprios.
-
 ## Como executar
 
-Não há etapa de build. Basta abrir o `index.html` no navegador, ou servir a pasta com qualquer servidor estático (ex.: extensão *Live Server* do VS Code, ou `npx serve .`). Também funciona publicado no GitHub Pages.
-
+Não há etapa de build. Basta abrir o `index.html` no navegador, ou servir a pasta com qualquer servidor estático 
 ## Estrutura
 
 ```
@@ -54,7 +51,7 @@ aurora-cafe/
 | `--star` | `#C98A12` | `#F2C14E` | Estrelas de avaliação |
 | `--danger` | `#B42318` | `#F2837A` | Selo "Fechado" e mensagens de erro |
 
-Cores das categorias (etiquetas e imagens):
+Cores das categorias:
 
 | Categoria | Hex |
 | --- | --- |
@@ -65,7 +62,7 @@ Cores das categorias (etiquetas e imagens):
 
 As combinações de texto e fundo foram escolhidas para atender ao contraste mínimo AA (4,5:1) do WCAG.
 
-### Tipografia (Google Fonts)
+### Tipografia
 
 - **Playfair Display** (600/700): logotipo, títulos e preços. É uma serifa elegante, que combina com o clima de cafeteria artesanal.
 - **Nunito** (400/600/700): corpo, navegação, botões e formulários. Arredondada e bem legível.
@@ -88,5 +85,3 @@ As combinações de texto e fundo foram escolhidas para atender ao contraste mí
 - `prefers-reduced-motion` desativa animações e transições.
 
 ---
-
-Projeto acadêmico. Nomes, preços e endereço são fictícios.
